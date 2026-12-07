@@ -1,6 +1,6 @@
 ---
 title: "Web Animations: WAAPI vs Motion"
-date: "2026-06-09"
+date: "2026-12-07"
 tags: ["frontend", "javascript", "react", "animations"]
 images:
   [
